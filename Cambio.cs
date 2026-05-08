@@ -4,7 +4,8 @@
 // static => não gera objetos
 static class Cambio
 {
-    // contrato estrito
+    // contrato estrito, melhor que: 
+    // public static int Converte(int valor, string moeda)
     public static Dinheiro Converte(Dinheiro pila)
     {
         if (pila.moeda == Moeda.USD) return new Dinheiro {
